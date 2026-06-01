@@ -1,3 +1,4 @@
-def test_hola():
-    mensaje= "Buscar en esta cadena la palabra hola"
-    assert "hola" in mensaje
+from app import mensaje
+
+def test_mensaje():
+    assert mensaje() == "Saludo desde docker :JC"

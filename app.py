@@ -1,3 +1,6 @@
+def mensaje():
+    return "Hola mundo"
+
 print("CALCULADORA SIMPLE")
 
 a = 10

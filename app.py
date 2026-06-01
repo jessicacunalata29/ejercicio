@@ -1,5 +1,9 @@
-def mensaje():
-    return "Saludo desde docker :JC"
+print("CALCULADORA SIMPLE")
 
-if __name__ == "__main__":
-    print(mensaje())
+a = 10
+b = 5
+
+print("Suma:", a + b)
+print("Resta:", a - b)
+print("Multiplicación:", a * b)
+print("División:", a / b)
